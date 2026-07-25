@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+aiofiles
+httpx
+opentelemetry-api
+opentelemetry-sdk
